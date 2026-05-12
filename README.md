@@ -1,4 +1,4 @@
-# API Key Validator 🔐
+# MAF API Key Validator 🔐
 
 <div align="center">
 
@@ -9,8 +9,11 @@
 [![GitHub stars](https://img.shields.io/github/stars/yourusername/api-key-validator?style=flat-square)](https://github.com/yourusername/api-key-validator)
 [![GitHub forks](https://img.shields.io/github/forks/yourusername/api-key-validator?style=flat-square)](https://github.com/yourusername/api-key-validator)
 [![Vercel Deployed](https://img.shields.io/badge/Vercel-Deployed-success?style=flat-square&logo=vercel)](https://vercel.com/)
+[![Built by MAF](https://img.shields.io/badge/Built%20by-MAF-teal?style=flat-square)](https://syedaliportfolio.carrd.co/)
 
 **Production-ready dashboard for validating OpenAI and Anthropic API keys with real-time diagnostics**
+
+*Built with ❤️ by MAF*
 
 [🌐 Live Demo](#demo) • [📖 Documentation](#documentation) • [🚀 Get Started](#quick-start) • [💬 Support](#support)
 

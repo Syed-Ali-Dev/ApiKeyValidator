@@ -110,7 +110,7 @@ export default function ValidatorDashboard() {
         {/* Header */}
         <div className="text-center mb-12">
           <h1 className="text-5xl font-bold mb-4 bg-gradient-to-r from-teal-400 to-orange-500 bg-clip-text text-transparent">
-            API Key Validator
+            MAF API Key Validator
           </h1>
           <p className="text-gray-300 text-lg">
             Professional validation tool for OpenAI and Anthropic API keys
@@ -368,6 +368,17 @@ export default function ValidatorDashboard() {
         {/* Footer */}
         <div className="text-center mt-12 text-gray-500 text-sm">
           <p>Secure • Fast • Professional API Key Validation</p>
+          <p className="mt-3">
+            Made by{' '}
+            <a
+              href="https://syedaliportfolio.carrd.co/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-teal-400 hover:text-teal-300 transition-colors font-semibold underline"
+            >
+              MAF
+            </a>
+          </p>
         </div>
       </div>
     </div>

@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "API Key Validator - Professional Testing Tool",
-  description: "Validate OpenAI and Anthropic API keys with detailed diagnostics, billing status, and rate limit information",
+  title: "MAF API Key Validator - Professional Testing Tool",
+  description: "MAF's professional API key validation dashboard for OpenAI and Anthropic API keys with detailed diagnostics, billing status, and rate limit information",
 };
 
 export default function RootLayout({
